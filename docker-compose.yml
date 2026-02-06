@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  performance-predictor:
+    build: .
+    ports:
+      - "3006:3006"
+    env_file:
+      - .env
